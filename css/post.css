@@ -1,0 +1,216 @@
+.two_column_container {
+  display: flex;
+  padding: 60px 40px;
+  gap: 50px;
+  max-width: 1098px;
+  margin: 0 auto;
+}
+
+.main_content {
+  width: 75%;
+  img {
+    width: 100%;
+  }
+}
+.main_content_border_btm {
+  border-bottom: 1px solid #f2f2f2;
+}
+.sidebar {
+  width: 25%;
+}
+
+.post_list {
+  li {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    border-top: 1px solid #e5e5e5;
+    border-bottom: 1px solid #e5e5e5;
+    padding: 10px 0;
+
+    &:not(:first-of-type) {
+      border-top: none;
+    }
+
+    a {
+      display: block;
+    }
+  }
+}
+
+.post_meta {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  :first-child {
+    margin-right: 15px;
+  }
+}
+
+.post_list_date {
+  color: rgb(0, 0, 0, 0.5);
+  font-size: small;
+  min-width: 80px;
+}
+
+.category_badge {
+  background: #319e55;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 2px;
+  font-size: 0.8rem;
+}
+
+.post_list_date,
+.category_badge {
+  white-space: nowrap;
+}
+
+.post_list_title {
+  font-size: 0.9rem;
+}
+
+.event_description {
+  margin-bottom: 20px;
+  line-height: 1.8rem;
+}
+
+.event_info {
+  margin-top: 20px;
+}
+
+.post_pagination {
+  display: flex;
+  width: 100%;
+  margin: 50px 0;
+
+  div {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+
+    a {
+      display: block;
+      text-decoration: underline;
+      text-underline-offset: 0.3rem;
+
+      &:hover {
+        text-decoration: none;
+      }
+    }
+
+    span {
+      display: block;
+    }
+  }
+}
+
+.prev_post_btn {
+  margin-right: auto;
+}
+
+.next_post_btn {
+  margin-left: auto;
+}
+
+.screen-reader-text {
+  display: none;
+}
+
+.widget {
+  &:not(:last-child) {
+    margin-bottom: 20px;
+  }
+
+  h2 {
+    font-size: 1rem;
+    font-weight: 600s;
+    background: #f5f5f5;
+    padding: 10px;
+  }
+
+  ul {
+    border-bottom: 2px solid #f2f2f2;
+    li {
+      a {
+        display: block;
+        padding: 10px;
+        font-size: 0.9rem;
+
+        &:hover {
+          background: #f5f5f5;
+        }
+      }
+    }
+  }
+}
+
+.wp-block-archives-dropdown {
+  label {
+    display: none !important;
+  }
+}
+
+/* wpのウィジェットの初期クラスにスタイルを当てている */
+#wp-block-archives-2 {
+  width: 100%;
+  padding: 10px;
+  border: 2px solid #f2f2f2;
+  border-radius: 2px;
+  -webkit-appearance: none;
+  appearance: none;
+  background-image: url("../img/logo/circle-chevron-down-solid-full.svg");
+  background-repeat: no-repeat;
+  background-size: 20px auto; /* 画像のサイズ（幅 高さ）*/
+  background-position: right 12px center;
+}
+
+/* wpのウィジェットの初期クラスにスタイルを当てている */
+.wp-block-tag-cloud {
+  display: flex;
+  gap: 5px 10px;
+  flex-wrap: wrap;
+  margin-top: 10px;
+
+  .tag-cloud-link {
+    margin: 0;
+  }
+
+  a {
+    color: rgba(0, 0, 0, 0.5);
+    border: 1px solid rgba(0, 0, 0, 0.1);
+    border-radius: 2px;
+    padding: 2px 4px;
+    color: rgba(0, 0, 0, 0.5);
+    font-size: 0.85rem;
+
+    &::before {
+      content: "#";
+      font-size: 0.8rem;
+      color: rgba(0, 0, 0, 0.5);
+      margin-right: 2px;
+    }
+  }
+}
+
+@media (max-width: 768px) {
+  .two_column_container {
+    flex-direction: column;
+    padding: 40px 20px;
+  }
+  .main_content {
+    width: 100%;
+  }
+  .sidebar {
+    width: 100%;
+  }
+
+  .post_list {
+    li {
+      flex-direction: column;
+      justify-content: center;
+      align-items: flex-start;
+      gap: 5px;
+    }
+  }
+}

@@ -1,0 +1,97 @@
+.contact_form {
+  max-width: 1100px;
+  margin: 0 auto 150px auto;
+  padding: 0 40px;
+}
+
+.contact_form_table {
+  width: 100%;
+  max-width: 900px;
+  margin: 50px auto;
+  table-layout: fixed;
+  border-collapse: collapse;
+}
+
+.contact_form_table th {
+  width: 200px;
+  background: #f5f5f5;
+  text-align: left;
+  padding: 24px 12px;
+  border-top: 2px solid #fff;
+  border-bottom: 2px solid #fff;
+}
+
+.contact_form_table td {
+  padding: 6px 12px;
+  border-top: 2px solid #f5f5f5;
+  border-bottom: 2px solid #f5f5f5;
+}
+
+.contact_form_table td input,
+.contact_form_table td textarea {
+  width: 100%;
+  height: 50px;
+  padding: 10px;
+  border: 2px solid #cccccc;
+  border-radius: 12px;
+}
+.contact_form_table td textarea {
+  height: 200px;
+}
+
+.error_message_area {
+  padding-top: 6px;
+}
+
+.error_message_area span {
+  color: #dc3232;
+}
+
+.confirmation_area {
+  text-align: center;
+}
+
+.confirmation_area div {
+  margin-bottom: 40px;
+}
+
+.contact_form_button {
+  background: #e9b2b1;
+  margin: 0 auto;
+  padding: 16px 50px;
+  font-size: 1.2rem;
+  text-align: center;
+}
+
+.form_send_error {
+  margin-top: 50px;
+  padding: 4px 8px;
+  border: 2px solid #ffb901;
+}
+
+.high_light_red {
+  color: #c00001;
+  font-size: 0.8em;
+}
+
+@media screen and (max-width: 768px) {
+  html {
+    font-size: 14px;
+  }
+  .contact_form {
+    padding: 0 16px;
+  }
+  .contact_form_table {
+    th,
+    td {
+      display: block;
+      width: 100%;
+    }
+    th {
+      padding: 12px;
+    }
+    td input {
+      height: 40px;
+    }
+  }
+}
